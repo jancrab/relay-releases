@@ -14,7 +14,11 @@ Back up the Equalizer APO configuration directory and note the current Windows o
 
 Open **Import from Peace** or **+ New profile**. With **Edit only** off, select the imported profile under **Equalizer → Profile**. For an empty starter, load an **EQ curve** and save with **Ctrl+S** first.
 
+If the output lacks an **APO** label, choose **Open Equalizer APO** in **Windows playback**. Windows may ask for administrator approval. Select your playback devices in Device Selector (Configurator on older versions), confirm the changes and close the tool. Relay refreshes the list. Restart Windows if prompted.
+
 Choose an output marked **APO**. Open **Assign more profiles** to connect additional saved profiles and imported presets to their outputs, including multiple headphones on the same DAC. Leave unused profiles on **Skip**. Preview creates local working copies of selected presets. Inspect **Preview replacement** and the additional assignments. Confirm **Back up, replace and switch**. This changes the Windows output and the active APO configuration. Test at low volume. Only the main profile starts playing. Selecting an approved profile in **Profile** now switches the Windows output and EQ automatically. **EQ curve** only changes the editor. If a reviewed EQ or device has changed, review the new setup first.
+
+Click the **Relay** logo or name in the upper left to return to the Equalizer from any page.
 
 ## Comparing EQ on and off
 
