@@ -20,6 +20,14 @@ Choose an output marked **APO**. Open **Assign more profiles** to connect additi
 
 Click the **Relay** logo or name in the upper left to return to the Equalizer from any page.
 
+## Check the active EQ
+
+1. Activate the saved profile and turn EQ on. In **Windows playback**, select its approved stereo output. The **APO** label indicates registration only.
+2. Click the waveform **Test EQ** button. Check the output name, pause other audio, and lower the listening volume. **Play quiet test** plays a half-second tone on that output. **Stop** cancels the check. Relay leaves the Windows volume, routing and APO files alone.
+3. A green waveform means the last Windows loopback measurement matched the profile at 12 frequencies on both channels. The result expires after 30 seconds. Relay compares the shape of the curve, so it cannot confirm preamp gain, identify the processing software uniquely or measure sound at the ears. It uses no microphone and saves no recording.
+
+If the signal is flat, check the selected device in Equalizer APO and Windows audio enhancements. Windows may capture audio before the EQ. Try a saved profile with a distinct curve. Flat presets, extra routing, channel effects, excessive boosts and unsupported mix formats can prevent a reliable test.
+
 ## Comparing EQ on and off
 
 Play a repeatable passage through the Windows default multimedia output. **Spectrum** shows the Windows mix in 31 bands. The line shows the calculated filter response. Toggle **EQ on** or **EQ off** with the approved profile active. Where a signal is present, grey marks show a recent snapshot of the other setting for eight seconds. Different music passages are not directly comparable. The Windows signal can be upstream of APO, so this display cannot prove that the hardware receives the correction. The spectrum uses local render loopback on the Equalizer page. It does not use a microphone or save audio. Turn it off to stop monitoring.
