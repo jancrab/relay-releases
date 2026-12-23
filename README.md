@@ -12,7 +12,13 @@ Relay is a Windows x64 equalizer frontend for Equalizer APO. Equalizer APO remai
 
 Back up the Equalizer APO configuration directory and note the current Windows output. Pause playback and lower the volume. Close Peace and Configuration Editor before allowing Relay to write the configuration. Avoid running multiple configuration writers.
 
-Open **Import from Peace** or **+ New profile**. With **Edit only** off, select your profile on the left. Choose the output marked **APO**, inspect **Preview replacement**, then confirm **Back up, replace and switch**. This changes the Windows output and the active APO configuration. Test at low volume. You can assign more than one profile to the same output.
+Open **Import from Peace** or **+ New profile**. With **Edit only** off, select the imported profile under **Equalizer → Profile**. For an empty starter, load an **EQ curve** and save with **Ctrl+S** first.
+
+Choose an output marked **APO**. Open **Assign more profiles** to connect additional saved profiles and imported presets to their outputs, including multiple headphones on the same DAC. Leave unused profiles on **Skip**. Preview creates local working copies of selected presets. Inspect **Preview replacement** and the additional assignments. Confirm **Back up, replace and switch**. This changes the Windows output and the active APO configuration. Test at low volume. Only the main profile starts playing. Selecting an approved profile in **Profile** now switches the Windows output and EQ automatically. **EQ curve** only changes the editor. If a reviewed EQ or device has changed, review the new setup first.
+
+## Comparing EQ on and off
+
+Play a repeatable passage through the Windows default multimedia output. **Spectrum** shows the Windows mix in 31 bands. The line shows the calculated filter response. Toggle **EQ on** or **EQ off** with the approved profile active. Where a signal is present, grey marks show a recent snapshot of the other setting for eight seconds. Different music passages are not directly comparable. The Windows signal can be upstream of APO, so this display cannot prove that the hardware receives the correction. The spectrum uses local render loopback on the Equalizer page. It does not use a microphone or save audio. Turn it off to stop monitoring.
 
 To undo the takeover, pause audio, open **Settings → Windows outputs**, inspect **Preview original and outputs** and restore only if the preview matches your backup. If the file changed unexpectedly, close Relay and review your backup before reopening Peace.
 
